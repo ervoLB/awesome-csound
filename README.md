@@ -74,6 +74,7 @@ Language bindings, game engine and host integrations, plugin opcode libraries, p
 - [vst3-risset](https://github.com/csound-plugins/vst3-risset) - Plugin opcodes enabling Csound orchestras to host and automate VST3 audio plugins.
 - [csudo](https://github.com/csudo/csudo) - Community-maintained collection of reusable User-Defined Opcodes (UDOs) for synthesis, effects, and utility workflows.
 - [Csound Opcode SDK](https://github.com/csound/opcode_sdk) - Official SDK and C++ plugin opcode framework (`plugin.h`) for writing high-performance custom Csound opcodes.
+- [csound-plugin-rs](https://github.com/PasqualeMainolfi/csound-plugin-rs) - Rust framework for writing Csound 7 plugin opcodes and building them with Cargo, loaded by Csound like C plugins without C shims or Csound patches (early active development). *(Csound 7)*
 - [Make A Lisp for Csound](https://github.com/hlolli/csound-make-a-lisp) - Clojure-style Lisp interpreter written directly in Csound 7, including an interactive browser showcase and REPL. *(Csound 7)*
 
 ## Learning Materials
