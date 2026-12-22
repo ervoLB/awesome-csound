@@ -32,6 +32,8 @@ IDEs, web environments, frontends, live coding tools, composition environments, 
 - [csound-mode](https://github.com/hlolli/csound-mode) - Emacs major mode for Csound development with syntax highlighting, interactive evaluation, and score/orchestra utilities.
 - [Csound Opcode Finder](https://csound.com/opcode-finder.html) - Official interactive web tool for browsing and filtering Csound's 1,500+ unit generators by synthesis and signal processing category.
 
+- [the_grainer](https://github.com/odiliscia/the_grainer) - Csound environment by Oscar Pablo Di Liscia for spatial and spectral granulation, shipped as a `.csd` with example soundfiles you can run and adapt for granular sound design.
+
 ## Products
 
 Published instruments, effects, plugins, apps, and hardware platforms built with or powered by Csound.
@@ -48,6 +50,8 @@ Published instruments, effects, plugins, apps, and hardware platforms built with
 - [Beatfox](https://github.com/micah-frank-studio/Beatfox) - Algorithmic electronic beat generator powered by Csound that continuously creates BPM-sorted rhythm patterns.
 - [mioSynth](https://github.com/YeshiNamkhai/mioSynth) - Compact open-source synthesizer instrument built on Csound.
 - [Godot Synths](https://github.com/nonameentername/godot-synths) - Collection of playable Csound-powered synthesizers built for the Godot game engine.
+
+- [Liveconvolver4](https://csound.com/showcase/2017/03/30/liveConvolver4) - Csound-based live convolution effect by Øyvind Brandtsegg and Sigurd Saue that convolves two live sources by updating the impulse response one partition at a time without clicks, used in cross-adaptive live performance.
 
 ## Extensions
 
@@ -92,6 +96,10 @@ Manuals, textbooks, tutorials, example collections, journals, and conference arc
 - [The Csound Book (MIT Press)](https://mitpress.mit.edu/9780262522618/the-csound-book/) - Landmark edited volume by Richard Boulanger covering software synthesis, sound design, signal processing, and algorithmic composition in Csound.
 - [Csound: A Sound and Music Computing System](https://link.springer.com/book/10.1007/978-3-319-45370-5) - Comprehensive modern textbook by Victor Lazzarini, Steven Yi, John ffitch, Joachim Heintz, Øyvind Brandtsegg, and Iain McCurdy (with [Volume II](https://link.springer.com/book/9789819220359) also published by Springer).
 - [Csound Books Catalog](https://csound.com/books.html) - Official catalog of published books on Csound across English, Italian, Spanish, and other languages.
+
+- [csound-expression Tutorial](https://github.com/spell-music/csound-expression/blob/master/tutorial/Index.md) - Step-by-step guide to writing Csound instruments, effects, and GUIs from Haskell with the csound-expression library.
+- [Amsterdam Catalog in Haskell](https://github.com/spell-music/amsterdam) - Port of the classic Amsterdam Catalog of Csound Computer Instruments to Haskell (csound-expression), useful for studying well-known synthesis recipes as code.
+- [Cross Adaptive Processing Research Project](http://crossadaptive.hf.ntnu.no/) - NTNU research blog documenting Csound-based cross-adaptive and live-processing techniques for improvised electroacoustic performance, with articles, tools, and recordings.
 
 ## Contributing
 
