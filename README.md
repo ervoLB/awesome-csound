@@ -33,6 +33,15 @@ IDEs, web environments, frontends, live coding tools, composition environments, 
 - [Csound Opcode Finder](https://csound.com/opcode-finder.html) - Official interactive web tool for browsing and filtering Csound's 1,500+ unit generators by synthesis and signal processing category.
 
 - [the_grainer](https://github.com/odiliscia/the_grainer) - Csound environment by Oscar Pablo Di Liscia for spatial and spectral granulation, shipped as a `.csd` with example soundfiles you can run and adapt for granular sound design.
+- [CsModular](https://github.com/gleb812/csmodular) - Web-based modular synthesizer environment built with Csound and HTML5 Canvas, supporting auto-switching audio/control jacks, Web MIDI with MIDI Learn, wavetables, and an interactive terminal.
+- [Orchestron](https://github.com/thomassresearch/orchestron) - Visual instrument workshop built on Csound for designing instruments from signal flow upward by wiring oscillators, envelopes, filters, physical models, and control signals in real time.
+- [Csound Visual](https://github.com/irregbex/csound-visual) - Open-source visual IDE and environment for Csound 7 on Windows featuring live coding, MIDI 2.0, piano roll, step sequencer, VST3 hosting and export, and live variable inspection. *(Csound 7)*
+- [cloud-7](https://github.com/gogins/cloud-7) - Single-page web application by Michael Gogins for algorithmic music composition combining Csound 7, CsoundAC, Strudel, a shader canvas, and a 3D piano roll in the browser or NW.js. *(Csound 7)*
+- [litePlay.js](https://github.com/g-ubimus/litePlay.js) - Browser-based lite coding environment powered by Csound and Web Audio ([online editor](https://g-ubimus.github.io/litePlay.js/)) requiring no local installation.
+- [csound-distrho](https://github.com/nonameentername/csound-distrho) - Framework for building cross-platform Csound audio plugins using the DISTRHO Plugin Framework (DPF) with a Web UI.
+- [Csound Language Server (csound-lsp)](https://github.com/PasqualeMainolfi/csound-lsp) - Rust-based Language Server Protocol (LSP) implementation for Csound 7 bringing diagnostics, completion, and editor integration to VS Code, Zed, Neovim, and Helix. *(Csound 7)*
+- [Csound Zed Support](https://github.com/PasqualeMainolfi/csound-zed) - Zed editor extension providing Csound 7 syntax highlighting, indentation, code folding, and opcode autocompletion. *(Csound 7)*
+- [Thuja](https://github.com/benmca/thuja) - Python module for algorithmic composition and live coding with Csound, offering Common Music-style itemstreams, score generation, and Ableton Link tempo sync. *(Csound 6)*
 
 ## Products
 
@@ -52,6 +61,8 @@ Published instruments, effects, plugins, apps, and hardware platforms built with
 - [Godot Synths](https://github.com/nonameentername/godot-synths) - Collection of playable Csound-powered synthesizers built for the Godot game engine.
 
 - [Liveconvolver4](https://csound.com/showcase/2017/03/30/liveConvolver4) - Csound-based live convolution effect by Øyvind Brandtsegg and Sigurd Saue that convolves two live sources by updating the impulse response one partition at a time without clicks, used in cross-adaptive live performance.
+- [Nebulae Unbound](https://github.com/uglifruit/nebulae-unbound) - Collection of 45+ instruments (Csound, Pure Data, SuperCollider), custom firmware, and an HDMI companion display for the Qu-Bit Nebulae V2 Eurorack module.
+- [norns_csound](https://github.com/daniel-mckemie/norns_csound) - Audio engine wrapper for monome norns allowing instruments and scripts to be programmed in Csound alongside or instead of SuperCollider. *(Csound 6)*
 
 ## Extensions
 
@@ -76,6 +87,10 @@ Language bindings, game engine and host integrations, plugin opcode libraries, p
 - [Csound Opcode SDK](https://github.com/csound/opcode_sdk) - Official SDK and C++ plugin opcode framework (`plugin.h`) for writing high-performance custom Csound opcodes.
 - [csound-plugin-rs](https://github.com/PasqualeMainolfi/csound-plugin-rs) - Rust framework for writing Csound 7 plugin opcodes and building them with Cargo, loaded by Csound like C plugins without C shims or Csound patches (early active development). *(Csound 7)*
 - [Make A Lisp for Csound](https://github.com/hlolli/csound-make-a-lisp) - Clojure-style Lisp interpreter written directly in Csound 7, including an interactive browser showcase and REPL. *(Csound 7)*
+- [tree-sitter-csound](https://github.com/PasqualeMainolfi/tree-sitter-csound) - Tree-sitter parser grammar for Csound 7 supporting orchestra/score syntax, structs, UDOs, and editor highlighting/indentation. *(Csound 7)*
+- [syi-plugins](https://github.com/kunstmusik/syi-plugins) - Native Csound 7 plugin opcode libraries by Steven Yi, including a Juno-60 nonlinear four-pole lowpass filter (`juno60vcf`) and Ambisonic/shoebox spatial processing (`spatial`). *(Csound 7)*
+- [getcsound](https://github.com/csound-plugins/getcsound) - Pure-Python package with no runtime dependencies that automatically downloads and installs Csound 7 for Python tools and libraries. *(Csound 7)*
+- [csound-nwjs](https://github.com/gogins-dev/csound-nwjs) - Native NW.js and Node.js module binding for embedding Csound in desktop JavaScript applications.
 
 ## Learning Materials
 
@@ -101,6 +116,8 @@ Manuals, textbooks, tutorials, example collections, journals, and conference arc
 - [csound-expression Tutorial](https://github.com/spell-music/csound-expression/blob/master/tutorial/Index.md) - Step-by-step guide to writing Csound instruments, effects, and GUIs from Haskell with the csound-expression library.
 - [Amsterdam Catalog in Haskell](https://github.com/spell-music/amsterdam) - Port of the classic Amsterdam Catalog of Csound Computer Instruments to Haskell (csound-expression), useful for studying well-known synthesis recipes as code.
 - [Cross Adaptive Processing Research Project](http://crossadaptive.hf.ntnu.no/) - NTNU research blog documenting Csound-based cross-adaptive and live-processing techniques for improvised electroacoustic performance, with articles, tools, and recordings.
+- [Csound Tutorials & The Csound Book (CSD Edition)](https://csound-tutorials.netlify.app/) - Interactive browser-playable and editable editions of Dr. Richard Boulanger's TOOTs and Chapter 1 of *The Csound Book* in both classic and modern Csound 7 style ([source](https://github.com/csounder/csound-tutorials)). *(Csound 6 & Csound 7)*
+- [Csound Cookbook](https://github.com/kunstmusik/csound-cookbook) - Interactive synthesis recipe collection by Steven Yi featuring browser-playable examples, explanations, and standalone Csound 7 `.csd` downloads. *(Csound 7)*
 
 ## Contributing
 
