@@ -42,6 +42,11 @@ IDEs, web environments, frontends, live coding tools, composition environments, 
 - [Csound Language Server (csound-lsp)](https://github.com/PasqualeMainolfi/csound-lsp) - Rust-based Language Server Protocol (LSP) implementation for Csound 7 bringing diagnostics, completion, and editor integration to VS Code, Zed, Neovim, and Helix. *(Csound 7)*
 - [Csound Zed Support](https://github.com/PasqualeMainolfi/csound-zed) - Zed editor extension providing Csound 7 syntax highlighting, indentation, code folding, and opcode autocompletion. *(Csound 7)*
 - [Thuja](https://github.com/benmca/thuja) - Python module for algorithmic composition and live coding with Csound, offering Common Music-style itemstreams, score generation, and Ableton Link tempo sync. *(Csound 6)*
+- [ggsynth](https://github.com/BPsoda/ggsynth) - Offline Python CLI for designing, rendering, measuring, and parameter-sweeping short sound effects written as native Csound orchestra/score patches, with an agent skill for AI coding agents ([docs](https://bpsoda.github.io/ggsynth/)). *(Csound 7)*
+- [hYdra2](https://github.com/HerrSteiner/hYdra2) - Qt 6 heterodyne/`adsyn` analysis-file editor by Malte Steiner with a 3D breakpoint view for editing partial amplitudes and frequencies; modern continuation of the hYdra tool from The Csound Book CD-ROM.
+- [Streusel](https://github.com/janishahn/streusel) - Offline music production toolkit for coding agents: write an editable JavaScript score, design instruments in Csound, and render stems, a stereo mix, and a 24-bit WAV master.
+- [PythonGranularEngine](https://github.com/DMGiulioRomano/PythonGranularEngine) - Compositional environment for granular synthesis on sampled sound: a YAML DSL describes grain streams that render through Csound (generated `.sco` scores) or NumPy, alongside an automatically generated graphic score.
+- [Csound 7 Installer](https://github.com/csound-plugins/installer) - Bootstrap scripts that download and install the official Csound 7 release on Linux, macOS, and Windows 11 with a single command. *(Csound 7)*
 
 ## Products
 
@@ -69,6 +74,8 @@ Published instruments, effects, plugins, apps, and hardware platforms built with
 - [Weather Sonification](https://doctorc-weathersonification.netlify.app/) - Interactive browser-based audio-visual system by Dr. Richard Boulanger that translates real-time temperature, wind, humidity, and atmospheric pressure data into generative modal music in Csound.
 - [Earthquake Sonification](https://doctorc-earthquakesonification.netlify.app/) - Browser-based Csound instrument by Dr. Richard Boulanger that sonifies worldwide USGS earthquake data across four orchestras with play-along and stereo recording.
 - [Music of Matter](https://doctorc-musicofmatter.netlify.app/) - Sonification trilogy by Dr. Richard Boulanger turning molecular vibrations, atomic light, and DNA into music with short films, playable Csound ensembles, and an editable score.
+- [Pulvis](https://github.com/NJyutong/pulvis-vst) - Granular synthesis plugins built on Csound (a freeze effect and two MIDI instruments) as VST3/AU for DAWs, also available as [modules for CsModular](https://github.com/NJyutong/csmodular-pulvis).
+- [Mode Collapse](https://modecollapse.ragesoss.com/) - Browser-based generative music app (ambient, many band styles, fiddle tunes) whose melodies, chords, and sounds evolve as you listen, made with Csound and Python compiled to WebAssembly ([source](https://github.com/ragesoss/mode-collapse)).
 
 ## Extensions
 
@@ -97,6 +104,7 @@ Language bindings, game engine and host integrations, plugin opcode libraries, p
 - [syi-plugins](https://github.com/kunstmusik/syi-plugins) - Native Csound 7 plugin opcode libraries by Steven Yi, including a Juno-60 nonlinear four-pole lowpass filter (`juno60vcf`) and Ambisonic/shoebox spatial processing (`spatial`). *(Csound 7)*
 - [getcsound](https://github.com/csound-plugins/getcsound) - Pure-Python package with no runtime dependencies that automatically downloads and installs Csound 7 for Python tools and libraries. *(Csound 7)*
 - [csound-nwjs](https://github.com/gogins-dev/csound-nwjs) - Native NW.js and Node.js module binding for embedding Csound in desktop JavaScript applications.
+- [godot-csound-distrho](https://github.com/nonameentername/godot-csound-distrho) - Godot addon for csound-distrho that exports self-contained LV2, VST3, CLAP, and AU Csound audio plugins with Godot-built web UIs.
 
 ## Learning Materials
 
@@ -126,6 +134,7 @@ Manuals, textbooks, tutorials, example collections, journals, and conference arc
 - [Dr.B's Csound Instrument Library](https://csound-tutorials.netlify.app/library/) - Searchable, browser-playable interactive archive of 4,507 Csound instruments collected since 1979 by Dr. Richard Boulanger, letting you hear, compare, edit, and play instruments with nothing to install. *(Csound 6 & Csound 7)*
 - [Learn Csound (Dr.B's Csound Library)](https://csound-tutorials.netlify.app/library/learn/) - Interactive learning hub by Dr. Richard Boulanger with browser-playable lessons by subject and courses on DSP, Csound as a programming language, synthesis, spectral processing, performance instruments, composition, and sound design, plus a shareable notebook for students and teachers.
 - [Csound Cookbook](https://github.com/kunstmusik/csound-cookbook) - Interactive synthesis recipe collection by Steven Yi featuring browser-playable examples, explanations, and standalone Csound 7 `.csd` downloads. *(Csound 7)*
+- [Dr.C Csound 7 Workshop Demo](https://github.com/csounder/Dr.C-Workshop-Demo) - Attendee materials from Dr. Richard Boulanger's LAC 2026 Csound 7 workshop, with Mac and Linux handouts for setting up Csound 7, CsoundQt 7, and Cabbage, plus offline demos. *(Csound 7)*
 
 ## Contributing
 
